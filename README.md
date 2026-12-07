@@ -1,7 +1,8 @@
+![Header Banner](./github.png)
+
 ### 👋 Overview
 
-
-Halo! Saya **Zakaria Tera Haikal Putra**, pelajar Rekayasa Perangkat Lunak (RPL) yang fokus pada *full-stack web development*, *editing*, *scripting* & otomasi, serta eksplorasi sistem dan *game dev*.
+Halo! Saya **Zakaria Tera**, pelajar Rekayasa Perangkat Lunak (RPL) yang fokus pada *full-stack web development*, *scripting* & otomasi, serta eksplorasi sistem dan *game dev*.
 
 - 🔭 **Fokus saat ini:** Membangun aplikasi web dengan Node.js, Express.js, PostgreSQL, dan Tailwind CSS.
 - 🌱 **Sedang mendalami:** Desain *database*, REST API, *automation/bot scripting*, serta 2D *game dev* di Godot.
@@ -9,9 +10,9 @@ Halo! Saya **Zakaria Tera Haikal Putra**, pelajar Rekayasa Perangkat Lunak (RPL)
 
 ---
 
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zakariatera&theme=chartreuse_dark)<br>
-![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=zakariatera&theme=chartreuse_dark)
-![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=zakariatera&theme=chartreuse_dark)
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zyrexiter-dev&theme=chartreuse_dark)<br>
+![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=zyrexiter-dev&theme=chartreuse_dark)
+![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=zyrexiter-dev&theme=chartreuse_dark)
 
 ### 🛠️ Languages And Tools
 
