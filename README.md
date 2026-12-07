@@ -10,9 +10,9 @@ Halo! Saya **Zakaria Tera**, pelajar Rekayasa Perangkat Lunak (RPL) yang fokus p
 
 ---
 
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zyrexiter-dev&theme=chartreuse_dark)<br>
-![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=zyrexiter-dev&theme=chartreuse_dark)
-![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=zyrexiter-dev&theme=chartreuse_dark)
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zakariatera&theme=chartreuse_dark)<br>
+![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=zakariatera&theme=chartreuse_dark)
+![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=zakariatera&theme=chartreuse_dark)
 
 ### 🛠️ Languages And Tools
 
